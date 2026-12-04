@@ -4,7 +4,7 @@
 // Test helpers adapted from seneca-transport-test@0.1.3 (foo_test,
 // foo_pintest, foo_fault), which no longer works with Seneca 4.
 
-var Assert = require('assert')
+var Assert = require('node:assert/strict')
 var Seneca = require('seneca')
 
 var REDIS_HOST = process.env.SENECA_TEST_REDIS_HOST || '127.0.0.1'
