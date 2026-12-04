@@ -37,3 +37,5 @@ of this release.
 * Travis, coveralls, eslint and pre-commit tooling removed;
   documentation reorganized in Diátaxis form under `docs/`.
 * The repository has an `.nvmrc` that selects Node.js 24.
+* The tests use `node:assert/strict` instead of `assert`. Every
+  check passes unchanged.
