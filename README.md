@@ -64,7 +64,7 @@ once. See [How the transport works](docs/explanation/how-it-works.md).
 ## Support
 
 * Report problems as [GitHub issues](https://github.com/senecajs/seneca-redis-pubsub-transport/issues).
-* Seneca documentation: [senecajs/seneca docs](https://github.com/senecajs/seneca/tree/master/docs).
+* Seneca documentation: [senecajs/seneca docs](https://github.com/senecajs/seneca/tree/main/docs).
 * This plugin is sponsored by [Voxgig](https://www.voxgig.com).
 
 ## API
