@@ -33,6 +33,13 @@ publish. The connections stay open until the Seneca instance closes.
 The plugin registers a close action that quits them, and Node exits only
 after they are quit.
 
+A `listen()` is ready only once Redis has confirmed every subscription
+it asked for, so a message sent after `ready` reaches it. A client
+subscribes to the reply channel of a topic before it sends on that
+topic: at `client()` for an unpinned client, and at the first message of
+each topic for a pinned one. It sends only once Redis has confirmed that
+subscription, so the reply, which Redis publishes once, reaches it.
+
 ## Seneca 4
 
 Version 1 supports Seneca 4 only.

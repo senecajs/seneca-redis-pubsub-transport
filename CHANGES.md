@@ -21,6 +21,12 @@ of this release.
   `listen` or `client`.
 * The close action is registered on `sys:seneca,cmd:close`, so the Redis
   connections are released and the process exits on `close()`.
+* A listener is ready, and a client sends, only once Redis has confirmed
+  the subscription. Redis gives a published message only to the
+  connections subscribed when it arrives, so a message sent just after
+  `ready`, or the reply to the first message of a pinned client, could be
+  lost, and the action timed out. Two tests hold back `SUBSCRIBE` to check
+  this.
 * The legacy type `pubsub` is removed. The transport plugin rejects that
   type with `plugin-needed` before this plugin sees it, on Seneca 3 as on
   Seneca 4. Use `type: 'redis'`.
