@@ -33,7 +33,8 @@ of this release.
 * Options are merged with `seneca.util.deep` in place of the deprecated
   `seneca.util.deepextend` (D2).
 * Connect with a Redis URL, the `url` option (PR #21).
-* `redis` 2.6.2 (PR #21). `lodash` moves from the 4.14.1 pin to
+* `redis` `^3.1.2`, which fixes a denial of service in its monitor mode
+  (GHSA-35q2-47q7-3pc3). The plugin does not use that mode. `lodash` moves from the 4.14.1 pin to
   `^4.17.21`, which fixes known prototype-pollution advisories.
 * Tests use `node:test` in place of lab 11 and seneca-transport-test,
   against Redis (`npm run services:up` starts `redis:8.10` on host port

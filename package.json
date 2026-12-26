@@ -48,7 +48,7 @@
   "license": "MIT",
   "dependencies": {
     "lodash": "^4.17.21",
-    "redis": "2.6.2"
+    "redis": "^3.1.2"
   },
   "devDependencies": {
     "@seneca/transport": "^9.0.0",
